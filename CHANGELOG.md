@@ -4,6 +4,10 @@ All notable changes to this edition are recorded here. Version numbers follow th
 
 ## [Unreleased]
 
+### Fixed
+
+- Op. II/3, mm. 1–232: full measure-by-measure visual collation against DdT 1903 (printed pp. 103–115, BSB images 113–125), reviewed by the editor against the page images on 2026-12-03 and 2026-12-04, repaired 106 findings across 78 measures (154 measures already matched DdT). Notable structural repairs include combining the m. 68 keyboard right-hand C♮4 and A4 into an eighth-note chord with a cautionary natural, moving the barline bass clef from m. 191 to the end of m. 190, restoring the common-time `meterSig` after m. 193, registering the restored m. 53 Violino `Lento.` (`op2_03.m53.st1.tempo`) in `playback/tempo-guide/op2_03.csv`, removing the duplicate figured bass in m. 46 (which also resolves its horizontal spacing gap), re-targeting the m. 198 cross-barline D4 tie to the quarter note (`ps1tt7nn`), and replacing the lower keyboard C4 quarter in m. 28 (`meter-review.op2_03.m28.c4`, absent from DdT) with a quarter space (correcting the 2026-10-20 revision entry). 16 event IDs and 9 non-event IDs are removed, 11 IDs are retained under different element tags (listed in the work's `revisionDesc`), newly added elements carry `op2_03.m*` IDs, and sounding accidentals (`@accid.ges`) were regenerated.
+
 ## [0.13.1] — 2026-11-23
 
 Eighth public pre-release, a patch to 0.13.0 with the same 17 works, still **corrected, not finalized**. It settles the reading at Op. II/2 m. 268, the one annotation of 0.13.0 labelled `unresolved-reading`, as a source reading, and records the comparison of the entries of the Op. II print's list of misprints that are filed under Sonata VII; neither changes the music. The entries filed under Sonatas III and IV and eight further places in the prints have not yet been examined; see the [release notes](docs/release-notes/0.13.1.md). No `xml:id` of v0.13.0 is gone, none is new, and none names a different element. Measure IDs, numbers, zones and facsimile links match v0.13.0 in all 17 works.
