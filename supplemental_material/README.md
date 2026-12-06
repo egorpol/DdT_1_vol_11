@@ -2,7 +2,7 @@
 
 These limited facsimile excerpts document readings discussed in the MEI
 annotations. They are listed in the order in which the readings appear in the
-volume (DdT 1903, printed pp. 3, 29, 39, 55, 75, 80, 85, 87, 94, 96, 97, 101, 106, 108, 112, 127, 128, 139, 141, 150, 151, 163, 173, 178, 180 and 181). Include this directory and its
+volume (DdT 1903, printed pp. 3, 29, 39, 55, 75, 80, 85, 87, 94, 96, 97, 101, 106, 108, 112, 123, 127, 128, 139, 141, 150, 151, 163, 173, 178, 180 and 181). Include this directory and its
 attribution with the score in the final release, preserving the relative paths.
 Crop provenance and checksums are recorded in [manifest.json](manifest.json).
 
@@ -816,6 +816,41 @@ specific F2 on the documentary image-quotation basis recorded above. The scope
 is the part of one historical-print bar on this staff, corresponding to part of
 DdT measure 168, showing the sign and its immediate musical context; no general
 scan-redistribution permission is asserted.
+
+## Op. II/4, measure 196, list of misprints
+
+![Entry from the print’s list of misprints for Fol 18 with the letter d in gestrichen dis](supplemental_material_op2_04_m196_errata_stimu1991.png)
+
+**Source:** Dieterich Buxtehude, *VII. Suonate à due, violino et violadagamba
+con cembalo*, Op. II (1696), Uppsala University Library, Düben Collection,
+`Uimtr 52:1–4`, RISM A/I B5205. Consulted through the STIMU facsimile edition
+(Utrecht, 1991, with an introduction by Kerala J. Snyder), supplied as
+university-library scans. The digitising institution was not named in the
+supplied provenance.
+
+**Location:** The print’s list of misprints after the dedication, Viola da
+gamba section, Sonata IV, supplied `scan-0008.jpg`, left-hand page. The
+entry reads “Fol 18. In der siebenden Zeil/ muß die 9. Note ein gestrichen
+dis seyn.” It names note 9 on printed p. 18, seventh staff of the Viola da
+gamba partbook (supplied `scan-0034.jpg`, left-hand page). This is the C4
+quarter on beat 1 of measure 196 in DdT 1903, printed p. 123 (BSB image 133).
+The [MEI annotation](../11_buxtehude_sonatas_final/buxtehude_op2_04_sonata_c_minor_corr.mei#editorial.op204.m196.errata)
+cites the entry as attestation for the emendation to E-flat4.
+
+**Image preparation:** a direct crop at the scan’s original pixel scale,
+1705 × 100 pixels, saved as PNG from the supplied JPEG access image after
+verifying its SHA-256 against the conversion inventory. The crop is limited
+to the entry. Since the scan tilts slightly upward to the right, small
+fringes of neighbouring lines enter the upper-left and lower-right edges
+of the unrotated rectangle. The TIFF master was not read for this crop.
+The crop manifest gives the coordinates, source checksum and upstream
+master provenance.
+
+**Intended reuse:** the excerpt accompanies the critical discussion as a
+documentary image quotation under UrhG §§ 51 and 63, as recorded above.
+The Roman “d” in “dis” has a closed bowl and a tall right-hand vertical
+ascender. The image lets readers inspect the letter form that distinguishes
+“dis” from “cis”, a feature a transcription alone would lose.
 
 ## Op. II/5, measure 31, list of misprints
 
