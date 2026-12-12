@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "completed_utc": "2026-12-06T03:05:31.522289+00:00",
+  "completed_utc": "2026-12-12T11:57:47.673979+00:00",
   "purpose": "Shared editorial findings for all assembled works; not publication sign-off.",
   "camat": {
     "module_version": "0.2.7",
@@ -14,7 +14,7 @@
     "lxml": "6.1.2",
     "Pillow": "12.3.0",
     "saxonche": "13.0.0",
-    "verovio": "6.3.0",
+    "verovio": "6.4.1",
     "music21": "10.5.0",
     "partitura": "1.9.0"
   },
@@ -35,7 +35,7 @@
     "check_relaxng": true,
     "check_schematron": true,
     "check_resources": true,
-    "check_network": false,
+    "check_network": true,
     "check_verovio": true,
     "check_camat_parse": true,
     "verovio_render_pages": true,
@@ -46,9 +46,9 @@
     {
       "work_key": "op1_01_sonata_f_major",
       "input_file": "11_buxtehude_sonatas_final/buxtehude_op1_01_sonata_f_major_corr.mei",
-      "input_sha256": "01288aa20cd0a729bfc3f247c023678bd5891361234f74fb712b392311ad0b58",
+      "input_sha256": "9b71cd1ec56ff136e2a0d065cfae62fba4f22d9ecfddfc31d1f612317f203ac2",
       "report_file": "11_buxtehude_sonatas_final/buxtehude_op1_01_sonata_f_major_corr_consistency_report.csv",
-      "report_sha256": "983963bc952b2e5eb30a25671f5d25722152067685adf386d9543191b44f86d9",
+      "report_sha256": "e8e581b9c0a66b5968c57a27990fad3a3ac0ef13d1699fec35f1f531ca39ddeb",
       "completion_status": "completed",
       "mei_conformance": "passed",
       "consumer_diagnostics": "passed",
@@ -89,10 +89,10 @@
           "findings_count": 0
         },
         "image_network": {
-          "requested": false,
+          "requested": true,
           "required": false,
-          "status": "skipped",
-          "reason": "Not requested."
+          "status": "passed",
+          "findings_count": 0
         },
         "verovio": {
           "requested": true,
@@ -117,9 +117,9 @@
     {
       "work_key": "op1_02_sonata_g_major",
       "input_file": "11_buxtehude_sonatas_final/buxtehude_op1_02_sonata_g_major_corr.mei",
-      "input_sha256": "40f4a4b79516d16997f9d41a5277b19f6e55b9d8ad171af2f1cb163560fe5ce4",
+      "input_sha256": "0c3fbedd089cd40d17137741ea94cf15b10961aa5d5d644e2168950a51718a35",
       "report_file": "11_buxtehude_sonatas_final/buxtehude_op1_02_sonata_g_major_corr_consistency_report.csv",
-      "report_sha256": "df8cd5083dfa178bf798583f6fdc6add3e4b5fca17356e7765024872d3c764f8",
+      "report_sha256": "fcf0ea2292515d4b400352e0e79e7755cf522cbc0f3a04bbc8171832ff8508f8",
       "completion_status": "completed",
       "mei_conformance": "passed",
       "consumer_diagnostics": "passed",
@@ -160,10 +160,10 @@
           "findings_count": 0
         },
         "image_network": {
-          "requested": false,
+          "requested": true,
           "required": false,
-          "status": "skipped",
-          "reason": "Not requested."
+          "status": "passed",
+          "findings_count": 0
         },
         "verovio": {
           "requested": true,
@@ -188,9 +188,9 @@
     {
       "work_key": "op1_03_sonata_a_minor",
       "input_file": "11_buxtehude_sonatas_final/buxtehude_op1_03_sonata_a_minor_corr.mei",
-      "input_sha256": "6bc33fd0f6c7fc00f32bbd0d8f0cbacccb5a134eb5891f934d56de4b3ee3745c",
+      "input_sha256": "f3f74b5921605d0a38c5c2cbfaceb357b6d6bdab5906678e7fb6de4bf248f0a2",
       "report_file": "11_buxtehude_sonatas_final/buxtehude_op1_03_sonata_a_minor_corr_consistency_report.csv",
-      "report_sha256": "cf247d727914255224c353429449ba34f6de88fd3e1e4b69d2549d5ed319ccec",
+      "report_sha256": "b3d2fa68c4c7660b59a32a0fe0851a19c12dc4063f8b5cde21273534cb19b7a5",
       "completion_status": "completed",
       "mei_conformance": "passed",
       "consumer_diagnostics": "passed",
@@ -231,10 +231,10 @@
           "findings_count": 0
         },
         "image_network": {
-          "requested": false,
+          "requested": true,
           "required": false,
-          "status": "skipped",
-          "reason": "Not requested."
+          "status": "passed",
+          "findings_count": 0
         },
         "verovio": {
           "requested": true,
@@ -259,9 +259,9 @@
     {
       "work_key": "op1_04_sonata_b_flat_major",
       "input_file": "11_buxtehude_sonatas_final/buxtehude_op1_04_sonata_b_flat_major_corr.mei",
-      "input_sha256": "1641f1e04bfd378e644f1c21c955f533ad94e2bdc3b1b9ae00b75f49bf2847dc",
+      "input_sha256": "044730e4504eeba4ea8afa6b36192330ceb6a634a4d5ab99f80601d995299afa",
       "report_file": "11_buxtehude_sonatas_final/buxtehude_op1_04_sonata_b_flat_major_corr_consistency_report.csv",
-      "report_sha256": "ecf7dbe5651aae8c142a839bc93ef531db83d25680484e3b0864466a5937846e",
+      "report_sha256": "0eabaab543e8f2549ab01add15c5de683fd2b037798e55a2e0e7cbd3b4643dd2",
       "completion_status": "completed",
       "mei_conformance": "passed",
       "consumer_diagnostics": "passed",
@@ -302,10 +302,10 @@
           "findings_count": 0
         },
         "image_network": {
-          "requested": false,
+          "requested": true,
           "required": false,
-          "status": "skipped",
-          "reason": "Not requested."
+          "status": "passed",
+          "findings_count": 0
         },
         "verovio": {
           "requested": true,
@@ -330,9 +330,9 @@
     {
       "work_key": "op1_05_sonata_c_major",
       "input_file": "11_buxtehude_sonatas_final/buxtehude_op1_05_sonata_c_major_corr.mei",
-      "input_sha256": "3215135d9e4e4e959ac11656fbc9f12ffd941c15b9fed5a9ff8fd705ef1b594d",
+      "input_sha256": "8db81c34a2a4ed466f3aee4792d8e43c24a7af948a15955922d27e872d2eca16",
       "report_file": "11_buxtehude_sonatas_final/buxtehude_op1_05_sonata_c_major_corr_consistency_report.csv",
-      "report_sha256": "a99a3beb568583d71e4f62869b367d3f10009e626df9ffe4c4647a4446302294",
+      "report_sha256": "8616154cd87f7f021fa532588ddfa42b02a09f0ffdd70edf05ee1952ab6c25de",
       "completion_status": "completed",
       "mei_conformance": "passed",
       "consumer_diagnostics": "passed",
@@ -374,10 +374,10 @@
           "findings_count": 0
         },
         "image_network": {
-          "requested": false,
+          "requested": true,
           "required": false,
-          "status": "skipped",
-          "reason": "Not requested."
+          "status": "passed",
+          "findings_count": 0
         },
         "verovio": {
           "requested": true,
@@ -402,9 +402,9 @@
     {
       "work_key": "op1_06_sonata_d_minor",
       "input_file": "11_buxtehude_sonatas_final/buxtehude_op1_06_sonata_d_minor_corr.mei",
-      "input_sha256": "ef2121909a9e6a105e5185ea6fdfd14b94af217fa0fae8fd9a8310cdb32e2c5c",
+      "input_sha256": "5732b54f7f5c504676e18879d748674164c62866fe2eb6acb67b832844b7850e",
       "report_file": "11_buxtehude_sonatas_final/buxtehude_op1_06_sonata_d_minor_corr_consistency_report.csv",
-      "report_sha256": "f6f07cfb4c48f98bbb2f208dd20fa5a157c26358007bad8beb4cfc6318645e5a",
+      "report_sha256": "0c538030bcbdb81b5f0471aebe0213a2ba6ae8acf6b8de24b28a6fe1f67bbb4b",
       "completion_status": "completed",
       "mei_conformance": "passed",
       "consumer_diagnostics": "passed",
@@ -446,10 +446,10 @@
           "findings_count": 0
         },
         "image_network": {
-          "requested": false,
+          "requested": true,
           "required": false,
-          "status": "skipped",
-          "reason": "Not requested."
+          "status": "passed",
+          "findings_count": 0
         },
         "verovio": {
           "requested": true,
@@ -474,9 +474,9 @@
     {
       "work_key": "op1_07_sonata_e_minor",
       "input_file": "11_buxtehude_sonatas_final/buxtehude_op1_07_sonata_e_minor_corr.mei",
-      "input_sha256": "9b7b7b028ba1c52779cc5afed9c9ef92706d6932165e3b86071a2f939d6d1adf",
+      "input_sha256": "6a6ed69588ce49eaec6c88735432c1e4f0baf23ba16d5d14bd0de68185d75551",
       "report_file": "11_buxtehude_sonatas_final/buxtehude_op1_07_sonata_e_minor_corr_consistency_report.csv",
-      "report_sha256": "ef4942639dc53d9de6cd3e0213beda0ad587213886657f710c6cb4bd8ee20070",
+      "report_sha256": "f36cd27317421b6a5ce312e93c271a5f893264016d2271fb1e382358e6542e90",
       "completion_status": "completed",
       "mei_conformance": "passed",
       "consumer_diagnostics": "passed",
@@ -517,10 +517,10 @@
           "findings_count": 0
         },
         "image_network": {
-          "requested": false,
+          "requested": true,
           "required": false,
-          "status": "skipped",
-          "reason": "Not requested."
+          "status": "passed",
+          "findings_count": 0
         },
         "verovio": {
           "requested": true,
@@ -545,9 +545,9 @@
     {
       "work_key": "op2_01_sonata_b_flat_major",
       "input_file": "11_buxtehude_sonatas_final/buxtehude_op2_01_sonata_b_flat_major_corr.mei",
-      "input_sha256": "dfb5a27af2355b8b412985238c114139c3d909dc6b51e38a460c91d6d33fa02a",
+      "input_sha256": "4d2628ffacbbe5834b66fc71d8f575bb3358e61d9ab0c05228981fa4856d655d",
       "report_file": "11_buxtehude_sonatas_final/buxtehude_op2_01_sonata_b_flat_major_corr_consistency_report.csv",
-      "report_sha256": "0f6df460b8a5f3b53fed06b43516e23ff8c0b17aff3daf1586e0c475390d366b",
+      "report_sha256": "049251abd60d50ac7100c529122b2be71b1562dfcf07b0c8957c916cade1b685",
       "completion_status": "completed",
       "mei_conformance": "passed",
       "consumer_diagnostics": "passed",
@@ -588,10 +588,10 @@
           "findings_count": 0
         },
         "image_network": {
-          "requested": false,
+          "requested": true,
           "required": false,
-          "status": "skipped",
-          "reason": "Not requested."
+          "status": "passed",
+          "findings_count": 0
         },
         "verovio": {
           "requested": true,
@@ -616,9 +616,9 @@
     {
       "work_key": "op2_02_sonata_d_major",
       "input_file": "11_buxtehude_sonatas_final/buxtehude_op2_02_sonata_d_major_corr.mei",
-      "input_sha256": "c155c704f7496215bbd67a45f01afe8b4f4964e9baff7061d498618f226fbafb",
+      "input_sha256": "8ee19346b679311610c9e7bda5954759801db38dad4e82a887fc750b7ac7f552",
       "report_file": "11_buxtehude_sonatas_final/buxtehude_op2_02_sonata_d_major_corr_consistency_report.csv",
-      "report_sha256": "2c9b73d16dd1c405231db7b761b75f00f734cda34db736eab3296ff7b15e2843",
+      "report_sha256": "fd32b0e25afa5b22f86224ca296d65c14b66af9fb5901d4231776c585b887af5",
       "completion_status": "completed",
       "mei_conformance": "passed",
       "consumer_diagnostics": "passed",
@@ -659,10 +659,10 @@
           "findings_count": 0
         },
         "image_network": {
-          "requested": false,
+          "requested": true,
           "required": false,
-          "status": "skipped",
-          "reason": "Not requested."
+          "status": "passed",
+          "findings_count": 0
         },
         "verovio": {
           "requested": true,
@@ -687,9 +687,9 @@
     {
       "work_key": "op2_03_sonata_g_minor",
       "input_file": "11_buxtehude_sonatas_final/buxtehude_op2_03_sonata_g_minor_corr.mei",
-      "input_sha256": "16a5240f1644106e64295e1761f3a44ea4a7fe20a993ab599707ac42fa6ff9f4",
+      "input_sha256": "a96cfaeae56238acc12c3ca04f1a96ee50dd3c16ea973d16cb7b5db4b8ebc9a3",
       "report_file": "11_buxtehude_sonatas_final/buxtehude_op2_03_sonata_g_minor_corr_consistency_report.csv",
-      "report_sha256": "41095ea3eeafa7c8fb061b06da892339db2cfcbdd8c09f5a81030557efbfa71a",
+      "report_sha256": "ceee6aaae0d7418bba2f0af43b86a3f8cbad0db1e34c5a013cdb4e69a93b2084",
       "completion_status": "completed",
       "mei_conformance": "passed",
       "consumer_diagnostics": "passed",
@@ -730,10 +730,10 @@
           "findings_count": 0
         },
         "image_network": {
-          "requested": false,
+          "requested": true,
           "required": false,
-          "status": "skipped",
-          "reason": "Not requested."
+          "status": "passed",
+          "findings_count": 0
         },
         "verovio": {
           "requested": true,
@@ -758,9 +758,9 @@
     {
       "work_key": "op2_04_sonata_c_minor",
       "input_file": "11_buxtehude_sonatas_final/buxtehude_op2_04_sonata_c_minor_corr.mei",
-      "input_sha256": "c18e95a79fb9101fd2312ced3d5576de904788dcf84b227b560bd0230fdb7995",
+      "input_sha256": "7cbed45aaf2111d327442f2bff4a589a69e6abbb089b5338e9a948eb89e52051",
       "report_file": "11_buxtehude_sonatas_final/buxtehude_op2_04_sonata_c_minor_corr_consistency_report.csv",
-      "report_sha256": "382199356ab2e82eb4770b8658482abe5977cb1465d5ea83e096e04dec88abc9",
+      "report_sha256": "3bf15882cd6643658a7a696e19ae433c8574abe4b392678fb8af830cdef0df5a",
       "completion_status": "completed",
       "mei_conformance": "passed",
       "consumer_diagnostics": "passed",
@@ -802,10 +802,10 @@
           "findings_count": 0
         },
         "image_network": {
-          "requested": false,
+          "requested": true,
           "required": false,
-          "status": "skipped",
-          "reason": "Not requested."
+          "status": "passed",
+          "findings_count": 0
         },
         "verovio": {
           "requested": true,
@@ -830,9 +830,9 @@
     {
       "work_key": "op2_05_sonata_a_major",
       "input_file": "11_buxtehude_sonatas_final/buxtehude_op2_05_sonata_a_major_corr.mei",
-      "input_sha256": "c263267763295a7b775a18c1cb8b54a26da4d586f4f040fd171338fdfa07bcab",
+      "input_sha256": "ec092eab585ba17e5532a0b36c281ff0e3cd7f5230abc30881f7ed01671fe0eb",
       "report_file": "11_buxtehude_sonatas_final/buxtehude_op2_05_sonata_a_major_corr_consistency_report.csv",
-      "report_sha256": "a269bea258c6f4d33020b60d82d3466d56bc78fce9be390478a050d764fefd4c",
+      "report_sha256": "fb68ecb76b298d70e305b9475ab15de4a563e18874f73d76fd9aa3204009fdfb",
       "completion_status": "completed",
       "mei_conformance": "passed",
       "consumer_diagnostics": "passed",
@@ -874,10 +874,10 @@
           "findings_count": 0
         },
         "image_network": {
-          "requested": false,
+          "requested": true,
           "required": false,
-          "status": "skipped",
-          "reason": "Not requested."
+          "status": "passed",
+          "findings_count": 0
         },
         "verovio": {
           "requested": true,
@@ -902,9 +902,9 @@
     {
       "work_key": "op2_06_sonata_e_major",
       "input_file": "11_buxtehude_sonatas_final/buxtehude_op2_06_sonata_e_major_corr.mei",
-      "input_sha256": "8f12aa64de423b44294219a6c1e600f6fd8acfb36f3de15e4fcf97e5301ea189",
+      "input_sha256": "9008c5f7f40b95e8f3f648012af24599119786c49952a7f6eac60b75a4852eb2",
       "report_file": "11_buxtehude_sonatas_final/buxtehude_op2_06_sonata_e_major_corr_consistency_report.csv",
-      "report_sha256": "76f7f0ade5489f9437085a1fa9a996cdb26e43157319f26d40b773a2dce1e79b",
+      "report_sha256": "ff4de63628465c62eca3614c0af2672b56ca99d0913bbfaa0f7351294ff39b3d",
       "completion_status": "completed",
       "mei_conformance": "passed",
       "consumer_diagnostics": "passed",
@@ -945,10 +945,10 @@
           "findings_count": 0
         },
         "image_network": {
-          "requested": false,
+          "requested": true,
           "required": false,
-          "status": "skipped",
-          "reason": "Not requested."
+          "status": "passed",
+          "findings_count": 0
         },
         "verovio": {
           "requested": true,
@@ -973,9 +973,9 @@
     {
       "work_key": "op2_07_sonata_f_major",
       "input_file": "11_buxtehude_sonatas_final/buxtehude_op2_07_sonata_f_major_corr.mei",
-      "input_sha256": "06bcf362aadf9f5a984c9dc68f4e101aee6fc3bb45d4b2452d0cf10f01e97248",
+      "input_sha256": "9870cc02b5ef320754f22a6947b4ba9f837f23f33c75dc0e6d657742e77069d0",
       "report_file": "11_buxtehude_sonatas_final/buxtehude_op2_07_sonata_f_major_corr_consistency_report.csv",
-      "report_sha256": "4a52e1a600dcf9f63c5a1dfeab80901750f52fc18172f4f135894512c090ff76",
+      "report_sha256": "125506c5bda60d2503ca2a82b9cda7cb976e1f0e60c30897623d384e481a7e72",
       "completion_status": "completed",
       "mei_conformance": "passed",
       "consumer_diagnostics": "passed",
@@ -1017,10 +1017,10 @@
           "findings_count": 0
         },
         "image_network": {
-          "requested": false,
+          "requested": true,
           "required": false,
-          "status": "skipped",
-          "reason": "Not requested."
+          "status": "passed",
+          "findings_count": 0
         },
         "verovio": {
           "requested": true,
@@ -1045,9 +1045,9 @@
     {
       "work_key": "app_01_suite_to_op1_04",
       "input_file": "11_buxtehude_sonatas_final/buxtehude_app_01_suite_to_op1_04_corr.mei",
-      "input_sha256": "d211c1b3a0e04e05eb8305d48668976484076878a44f730b2bab04b95782ff87",
+      "input_sha256": "f8b92d3fd697565deb770180fc67cf40c0490142bd89064966c3748c7c24edd7",
       "report_file": "11_buxtehude_sonatas_final/buxtehude_app_01_suite_to_op1_04_corr_consistency_report.csv",
-      "report_sha256": "3aac08b70cc3bb86d4b9a3b1115fb604a8cae7e0cfc9fe4df7994ea9acdff7c2",
+      "report_sha256": "c925bc8e925687b1cdb1d5107d8012992b195482a54e432b2f7b007158fc3829",
       "completion_status": "completed",
       "mei_conformance": "passed",
       "consumer_diagnostics": "passed",
@@ -1088,10 +1088,10 @@
           "findings_count": 0
         },
         "image_network": {
-          "requested": false,
+          "requested": true,
           "required": false,
-          "status": "skipped",
-          "reason": "Not requested."
+          "status": "passed",
+          "findings_count": 0
         },
         "verovio": {
           "requested": true,
@@ -1116,9 +1116,9 @@
     {
       "work_key": "app_02_sonata_2violins_gamba_cembalo_c_major",
       "input_file": "11_buxtehude_sonatas_final/buxtehude_app_02_sonata_2violins_gamba_cembalo_c_major_corr.mei",
-      "input_sha256": "d421ffdd2f2433a8ed0c27e371ffd3af256ecd27ac939f99202a76833cae089f",
+      "input_sha256": "ea65707dc18597a4e3305e412a5087ee6e0d930ce118be2374e7c70058f56da8",
       "report_file": "11_buxtehude_sonatas_final/buxtehude_app_02_sonata_2violins_gamba_cembalo_c_major_corr_consistency_report.csv",
-      "report_sha256": "f39fe8248963a78c683a4111f8f7186b2a582aaa50f3e0309fc2351bfb3bbe90",
+      "report_sha256": "38769fb508f12ab245079e8671e2b1e43d15b4f6aa10f2468deb13c5438f8144",
       "completion_status": "completed",
       "mei_conformance": "passed",
       "consumer_diagnostics": "passed",
@@ -1159,10 +1159,10 @@
           "findings_count": 0
         },
         "image_network": {
-          "requested": false,
+          "requested": true,
           "required": false,
-          "status": "skipped",
-          "reason": "Not requested."
+          "status": "passed",
+          "findings_count": 0
         },
         "verovio": {
           "requested": true,
@@ -1187,9 +1187,9 @@
     {
       "work_key": "app_03_sonata_gamba_violin_cembalo_d_major",
       "input_file": "11_buxtehude_sonatas_final/buxtehude_app_03_sonata_gamba_violin_cembalo_d_major_corr.mei",
-      "input_sha256": "69172b37c04f78aae7d9576ecc366fd8dc7061b0983752bb70aa58d666c072ba",
+      "input_sha256": "f37eb9ef4650f84c03ee9cc86c5e773454abbb7f1ab1c7aab3ddb440ca4df7db",
       "report_file": "11_buxtehude_sonatas_final/buxtehude_app_03_sonata_gamba_violin_cembalo_d_major_corr_consistency_report.csv",
-      "report_sha256": "8149a94f20dd8f55175c68756d90a1fab85c6f38220a9196126314811b792b66",
+      "report_sha256": "cd2ab55691c9b4bf58495dfcfd39dad5e772b50d0c9bb6956b6c2302008f7d0c",
       "completion_status": "completed",
       "mei_conformance": "passed",
       "consumer_diagnostics": "passed",
@@ -1230,10 +1230,10 @@
           "findings_count": 0
         },
         "image_network": {
-          "requested": false,
+          "requested": true,
           "required": false,
-          "status": "skipped",
-          "reason": "Not requested."
+          "status": "passed",
+          "findings_count": 0
         },
         "verovio": {
           "requested": true,
