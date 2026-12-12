@@ -14,8 +14,8 @@
 import { mapTempoSections } from './tempo-map.js';
 import { SOUND_CHOICES, ENCODED_SOUNDS, soundKey, soundProgram, needsConsent, restoredChoice, allSound } from './sound-choice.js';
 
-const VEROVIO_URL = 'https://cdn.jsdelivr.net/npm/verovio@6.3.0/dist/verovio-toolkit-wasm.js';
-const VEROVIO_SRI = 'sha384-7oICD/hf52uWdE8X0lMFqe7iIspaUj3aQjeZUnBQZpxjrZcHtqlRd3C78cje2e19';
+const VEROVIO_URL = 'https://cdn.jsdelivr.net/npm/verovio@6.4.1/dist/verovio-toolkit-wasm.js';
+const VEROVIO_SRI = 'sha384-hzhma/xoJaEwUDLEd6OT7wWvVK1Tuj9yic8bwZJZIfY8U0G/RSkmFCGBZYm9AOWI';
 const REPO_BLOB = 'https://github.com/egorpol/DdT_1_vol_11/blob/main/';
 // Relative refs in the notes resolve against the scores' folder in the repository.
 const MEI_DIR = '11_buxtehude_sonatas_final/';
@@ -24,7 +24,10 @@ const EXCERPT_RIGHTS = `${REPO_BLOB}supplemental_material/README.md`;
 const PAGE_OFFSET = 10;
 const VEROVIO_OPTIONS = {
   breaks: 'encoded', adjustPageHeight: true, footer: 'none', svgViewBox: true, condense: 'none',
-  scale: 35, spacingLinear: 0.25, spacingNonLinear: 0.6, minLastJustification: 0,
+  scale: 35, pageWidth: 3200, pageMarginLeft: 120, pageMarginRight: 70,
+  spacingLinear: 0.28, spacingNonLinear: 0.6,
+  spacingStaff: 15, spacingBraceGroup: 16, dynamDist: 1.5,
+  minLastJustification: 0,
 };
 const SETTINGS = { playback: 'ddt-viewer-playback', markNotes: 'ddt-viewer-mark-notes', measureBoxes: 'ddt-viewer-measure-boxes' };
 // The status line's opening text, shown again when a pin is dropped.
@@ -185,7 +188,9 @@ function scoreMessage(text) {
 function setStatus(text, id = '') {
   const code = document.createElement('code');
   code.textContent = id;
-  $('status').replaceChildren(id ? `${text} · ` : text, code);
+  const out = $('status');
+  out.replaceChildren(id ? `${text} · ` : text, code);
+  out.title = id ? `${text} · ${id}` : text;
 }
 
 function link(text, href) {
@@ -1182,7 +1187,8 @@ function showFacsError(text) {
 // The IIIF image is requested in steps of 500 pixels, no wider than the
 // graphic the zones were measured on.
 function imageWidth(surface) {
-  const pixels = ($('facs').clientWidth || 600) * (window.devicePixelRatio || 1);
+  const boxWidth = $('facs').getBoundingClientRect().width || $('facs').clientWidth || 600;
+  const pixels = boxWidth * (window.devicePixelRatio || 1);
   return Math.min(surface.width, Math.ceil(pixels / 500) * 500);
 }
 
@@ -1384,10 +1390,14 @@ function bindUi() {
   });
 
   let lastWidth = 0;
+  let resizeFrame = 0;
   new ResizeObserver(([entry]) => {
-    const width = Math.round(entry.contentRect.width);
-    if (width !== lastWidth) { lastWidth = width; renderFacsimile(); }
-  }).observe($('facs'));
+    const width = Math.round(entry.borderBoxSize?.[0]?.inlineSize ?? entry.contentRect.width);
+    if (width === lastWidth) return;
+    lastWidth = width;
+    cancelAnimationFrame(resizeFrame);
+    resizeFrame = requestAnimationFrame(() => renderFacsimile());
+  }).observe($('facs'), { box: 'border-box' });
 }
 
 async function main() {

@@ -2,6 +2,8 @@
 
 Reassessed on 2026-10-26 with the pinned Verovio 6.3.0 runtime. Four edition issues are resolved: redundant key restatements, cross-layer ties, repeat playback and the composer heading. The editor accepted the two remaining engraving limitations on that date: tall figured-bass parentheses and the shared dotted C4 head. Their musical readings remain intact; this acceptance does not mean the upstream limitations are fixed. An open report is not a reason to change a source reading or file a duplicate.
 
+*Recheck, 2026-12-12 (Verovio `6.4.1-fbe8f46`):* the pinned viewer and Python environment were upgraded from Verovio 6.3.0 to 6.4.1. All 17 works preserve their 181 pages and MIDI output (both expanded and with `expandNever`), and the two accepted engraving limitations (Op. I/7 m. 250 tall figured-bass parentheses and Op. I/3 m. 17 separated dotted-quarter C4 heads) remain unchanged under 6.4.1. The historical 2026-10-26 and 2026-11-02 sections below retain their original 6.3.0 notes.
+
 ## Unprinted courtesy key signatures
 
 **Status: resolved in the edition, 2026-10-26.** Removed 77 redundant key

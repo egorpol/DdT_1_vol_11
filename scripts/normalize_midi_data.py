@@ -4,7 +4,7 @@
 Editor's decision (2026-10-27, refined 2026-10-28): each part gets a General
 MIDI program from the staff's role in validation/editorial-works.json, written
 as @midi.instrnum (0-based) only — not @midi.instrname (MEI Schematron allows
-only one of the two, and Verovio 6.3.0 reads the number). Any midi.instrname
+only one of the two, and Verovio 6.4.1 reads the number). Any midi.instrname
 on an instrDef is removed. Parts in score order: every staff whose role is not
 keyboard_realization_* is one part; the two realization staves share one part
 (their <instrDef> sits on the brace <staffGrp>). Channels count 0, 1, 2 …

@@ -82,7 +82,7 @@ Retain DdT's printed staff arrangement and keyboard realization. In the pilot, s
 
 ## Sounding pitch and MIDI
 
-The written notation determines sounding pitch: the key signature, a printed accidental, which holds for its staff, letter and octave until the barline, and a tie, which carries a pitch across the barline. CAMAT resolves pitch by these rules. Verovio's MIDI output (6.3.0) and music21's MEI import (10.5.0) do not: they take a note's pitch only from its own `@accid` or `@accid.ges`, so an unmarked B4 under an F-major key signature plays B-natural there.
+The written notation determines sounding pitch: the key signature, a printed accidental, which holds for its staff, letter and octave until the barline, and a tie, which carries a pitch across the barline. CAMAT resolves pitch by these rules. Verovio's MIDI output (6.4.1) and music21's MEI import (10.5.0) do not: they take a note's pitch only from its own `@accid` or `@accid.ges`, so an unmarked B4 under an F-major key signature plays B-natural there.
 
 The assembled works therefore carry `@accid.ges` values derived from CAMAT's resolution; nobody enters them by hand.
 
@@ -94,9 +94,9 @@ The assembled works therefore carry `@accid.ges` values derived from CAMAT's res
 
 MIDI playback instruments and channels are set from the staff roles in `validation/editorial-works.json`, not from the OMR export. Tempo words stay in the encoding; metronome numbers do not.
 
-- Each part gets a General MIDI program as `@midi.instrnum` (0-based GM number) only: `violin` / `violin_1` / `violin_2` → 40 Violin; `viola_da_gamba` → 42 Cello; `violone` → 43 Contrabass; `figured_continuo_bass`, `keyboard_realization_upper` and `keyboard_realization_lower` → 6 Harpsichord. Do not write `@midi.instrname`: MEI Schematron allows only one of the two, and Verovio 6.3.0 reads the number.
+- Each part gets a General MIDI program as `@midi.instrnum` (0-based GM number) only: `violin` / `violin_1` / `violin_2` → 40 Violin; `viola_da_gamba` → 42 Cello; `violone` → 43 Contrabass; `figured_continuo_bass`, `keyboard_realization_upper` and `keyboard_realization_lower` → 6 Harpsichord. Do not write `@midi.instrname`: MEI Schematron allows only one of the two, and Verovio 6.4.1 reads the number.
 - Parts follow score order: every staff whose role is not `keyboard_realization_*` is one part; the two realization staves are one part. Channels count 0, 1, 2 … and skip 9 (GM percussion). The realization's `<instrDef>` sits on the brace `<staffGrp>` that holds both staff definitions.
-- Verovio 6.3.0 reads instrument data only from the opening `scoreDef`, so later `scoreDef`s (as in Op. II/1 and II/7) repeat the same channel and program values.
+- Verovio 6.4.1 reads instrument data only from the opening `scoreDef`, so later `scoreDef`s (as in Op. II/1 and II/7) repeat the same channel and program values.
 - Assembled works carry no `@midi.bpm` or `@midi.mspb` on any element, and no `@mm`, `@mm.unit` or `@mm.dots` on tempo marks. Tempo elements keep their words and other attributes; a player chooses the tempo. Do not add `scoreDef@midi.bpm`.
 - Figured bass and realization both sound in the data; a player may mute either layer.
 - After adding a work or changing staves, run `.venv/bin/python scripts/normalize_midi_data.py --write`; `tests/test_midi_data.py` fails while an instrument definition or a tempo value is out of step.
