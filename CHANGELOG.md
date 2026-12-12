@@ -4,6 +4,10 @@ All notable changes to this edition are recorded here. Version numbers follow th
 
 ## [Unreleased]
 
+## [0.14.0] — 2026-12-12
+
+Ninth public pre-release, a minor step from 0.13.1 with the same 17 works, still **corrected, not finalized**. It applies a full measure-by-measure visual collation of Op. II/3 against DdT 1903 (106 repairs across 78 measures), compares the entries of the Op. II print's list of misprints filed under Sonata IV and adopts one of them at Op. II/4, m. 196 (viola da gamba C4 to E-flat4), and upgrades the pinned viewer and Python runtime from Verovio 6.3.0 to 6.4.1 with folio-scale score spacing, layout stability polish and update checks. The entries filed under Sonata III and ten further places in the prints have not yet been examined; see the [release notes](docs/release-notes/0.14.0.md). Twenty-five `xml:id`s of v0.13.1 are gone (16 event IDs and 9 non-event IDs, all in Op. II/3) and eleven are retained under different element tags (all in Op. II/3); under the `0.x` pre-release sequence (as in 0.11.0, 0.12.0 and 0.13.0), these identifier changes make this a minor step rather than a patch; 48 IDs are new (47 in Op. II/3 and one annotation in Op. II/4). Measure IDs, numbers, zones and facsimile links match v0.13.1 in all 17 works.
+
 ### Added
 
 - `scripts/update_verovio.py` and `tests/test_update_verovio.py`, ported from `DdT_1_vol_29_30` (`6b6e0b0`): checks and updates pinned Verovio versions and jsDelivr SHA-384 SRI hashes across `site/viewer.js` and `requirements.txt`, and verifies `VEROVIO_OPTIONS` invariants and pin sync in CI.
@@ -13,6 +17,7 @@ All notable changes to this edition are recorded here. Version numbers follow th
 
 - Viewer and runtime upgraded from Verovio 6.3.0 to 6.4.1 (`6.4.1-fbe8f46`, pinned in `site/viewer.js` with verified SHA-384 SRI and in `requirements.txt`; live notes updated in `docs/mei-encoding-profile.md`, `docs/issues.md` and `scripts/normalize_midi_data.py`). Ported viewer spacing and layout polish from `DdT_1_vol_29_30` (`6b6e0b0`) while preserving MIDI playback, tempo guide and source excerpts: `VEROVIO_OPTIONS` now uses folio-scale width (`pageWidth: 3200`, `pageMarginLeft: 120`, `pageMarginRight: 70`, `spacingLinear: 0.28`, `spacingNonLinear: 0.6`, `spacingStaff: 15`, `spacingBraceGroup: 16`, `dynamDist: 1.5`, `minLastJustification: 0`), eliminating all 87 compressed systems across the 17 works / 181 pages with zero left-label clipping and folio proportions matching the DdT scans (`W/H` avg `0.750`); `site/viewer.css` widens the container (`1760px`) and score pane (`1.25fr 1fr`), adds a Times-metric serif fallback on `.score svg.definition-scale`, prevents hover toolbar height jumps with single-line `#status` ellipsis (plus full `title` tooltip in `setStatus()`, wrapping below `600px`), and stabilizes the sticky `.facs` scrollbar (`overflow-y: auto; overflow-x: hidden; scrollbar-gutter: stable; overflow-anchor: none;`); `site/viewer.js` computes `imageWidth()` from `getBoundingClientRect().width` and coalesces `border-box` `ResizeObserver` callbacks on `#facs` with `requestAnimationFrame`.
 - On 2026-12-05, the nine entries of the Op. II print’s list of misprints filed under Sonata IV were compared with the encoding and the partbook staves they name. The checks included the Violino and Cembalo partbooks at m. 196. The editor reviewed the readings on 2026-12-06. DdT already has seven corrected readings, one entry corrects a custos outside the encoding, and the remaining entry is adopted at m. 196. The other eight entries require no additions to the score. Op. II/4’s `src.stimu1991.op2` availability statement now records the list-entry excerpt. The `editorialDecl` records the comparison and drops the former limit on the passages compared. The two sentences limiting the continuo comparison to mm. 125–128 were removed from `editorial.figure.op204-m125-127` and `editorial.bass.op204-m125`. The [editorial policy](docs/editorial-policy.md#sources-and-their-roles) now records coverage of Sonatas I, II, IV, V, VI and VII from 2026-11-15 to 2026-12-06. The entries filed under Sonata III still await comparison with the Op. II print’s list of misprints. The Op. II/3 visual collation below concerns the DdT score.
+- All 17 MEI headers now read `<edition n="0.14.0">Corrected working edition (pre-release)</edition>`, the last-updated date is 2026-12-12, and each `revisionDesc` gets a top `<change isodate="2026-12-12">` entry. The consistency reports and `validation/editorial-reports.json` are refreshed with Verovio 6.4.1 and live image-URL checks.
 
 ### Fixed
 
@@ -255,6 +260,7 @@ First public pre-release. The 16 assembled works are **corrected, not finalized*
 
 - The page-level OMR files from musiconn.scoresearch in `11_buxtehude_dietrich_buxtehudes_instrumentalwerke_bsb00023199/`, from which the work-level files were assembled. They are source material, not part of the edition text.
 
+[0.14.0]: https://github.com/egorpol/DdT_1_vol_11/releases/tag/v0.14.0
 [0.13.1]: https://github.com/egorpol/DdT_1_vol_11/releases/tag/v0.13.1
 [0.13.0]: https://github.com/egorpol/DdT_1_vol_11/releases/tag/v0.13.0
 [0.12.2]: https://github.com/egorpol/DdT_1_vol_11/releases/tag/v0.12.2
