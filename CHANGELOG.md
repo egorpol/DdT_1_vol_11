@@ -1,6 +1,6 @@
 # Changelog
 
-All notable changes to this edition are recorded here. Version numbers follow the [encoding profile](docs/mei-encoding-profile.md#release-identity-versions-and-citation): patch releases for compatible corrections or metadata fixes that keep event IDs, minor releases for added works or coverage, and major releases for changes to event identity, segmentation or analytical interpretation. Musical corrections are listed even when the version step is small.
+All notable changes to this edition are recorded here. Version numbers follow the [encoding profile](docs/mei-encoding-profile.md#release-identity-versions-and-citation): patch releases for compatible corrections or metadata fixes that keep event IDs, minor releases for added works or coverage, and major releases for changes to event identity, segmentation or analytical interpretation once `1.0.0` is reached (during the `0.x` pre-release sequence, while `1.0.0` is reserved for the finalized release, removed or re-tagged event IDs take a minor release rather than a patch). Musical corrections are listed even when the version step is small.
 
 ## [Unreleased]
 
